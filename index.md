@@ -4,7 +4,7 @@ Software Engineer with a decade of experience working on highly interactive, bro
 
 ## Professional Experience
 
-### Senior Software Engineer (BIM) - Procore Technologies - _August 2021 - Present_
+### Senior Software Engineer (BIM) - Procore Technologies - _August 2021 - April 2026_
 
 - Worked on a BIM model viewer using a custom **WebGL** rendering engine (originally based off of **three.js**) released as a [Javascript package on npm](https://www.npmjs.com/package/@procore/bim-webviewer-sdk) consumed by first, second, and third-parties.
 - Implemented a real-time 2D **SVG** markup system anchored to 3D model space

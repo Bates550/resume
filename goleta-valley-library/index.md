@@ -68,6 +68,6 @@ B.S. Computer Engineering UC Santa Barbara
 
 ## Other Interests
 
-- Hobby game development: [Sharon Goes to Charon](https://bates550.itch.io/sharon-goes-to-charon), [Make Way for Mushrooms](https://bates550.itch.io/make-way-for-mushrooms), [Lazer Chain](https://bates550.itch.io/lazer-chain)
+- Hobby game development ([bates550.itch.io](https://bates550.itch.io/))
 - [Surfing](./surfing.jpg)
 - Gardening

@@ -1,6 +1,6 @@
 # Sean Spearman
 
-Software Engineer with a decade of experience working on highly interactive, browser-based applications. Passionate about pushing the boundaries of what can be done in a web browser.
+Detail-oriented and dependable community volunteer with experience organizing activities, working collaboratively, and completing careful hands-on tasks. Bringing strong accuracy and organizational skills developed through a decade in software engineering.
 
 ## Volunteer Experience
 

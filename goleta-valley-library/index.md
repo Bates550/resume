@@ -44,17 +44,6 @@ Software Engineer with a decade of experience working on highly interactive, bro
 
 - Worked with the studio proprietor to bring nearly complete client websites across the finish line by applying technical fixes and giving each project its final polish.
 
-## Technical Skills
-
-- Javascript / Typescript / Node
-  - WebGL, WebGPU, three.js
-  - Web Workers, IndexedDB, OPFS
-  - React, Redux, Vue, Next.js
-  - cloudflare
-  - webpack, babel, vite
-  - karma, jasmine, jest, cypress, vitest, mocha, chai
-- Rust -> WebAssembly (WASM)
-
 ## Education
 
 B.S. Computer Engineering UC Santa Barbara

@@ -8,5 +8,4 @@ My community volunteer work has also given me hands-on experience and strengthen
 
 I would be glad to bring my care, organization, and collaborative spirit to the friendly team at Goleta Valley Library. Thank you for considering my application.
 
-Sincerely,
-Sean Spearman
+Sincerely,<br />Sean Spearman

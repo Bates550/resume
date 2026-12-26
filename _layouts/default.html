@@ -17,17 +17,26 @@
     <script>anchors.add();</script>
     <script>
       const heading = document.querySelector("h1");
-      const lastSegment = window.location.pathname
+      const segments = window.location.pathname
         .split("/")
         .filter(Boolean)
-        .at(-1);
+        .slice(1); // Skip "resume"
 
-      if (heading && lastSegment) {
-        const routeTitle = decodeURIComponent(lastSegment)
+      function toTitleCase(segment) {
+        return decodeURIComponent(segment)
           .replace(/[-_]+/g, " ")
           .replace(/\b\w/g, (letter) => letter.toUpperCase());
+      }
 
-        document.title = `${heading.textContent.trim()} | ${routeTitle}`;
+      if (heading) {
+        const pageParts = segments.length
+          ? segments.map(toTitleCase)
+          : ["Resume"];
+
+        document.title = [
+          heading.textContent.trim(),
+          ...pageParts
+        ].join(" | ");
       }
     </script>
   </body>

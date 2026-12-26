@@ -4,20 +4,20 @@ Detail-oriented and dependable community volunteer with experience organizing ac
 
 ## Volunteer Experience
 
-### Founder and Organizer - [805 Origami](https://www.805origami.com/) - _2021 - Present_
+### Founder and Organizer - [805 Origami](https://www.805origami.com/) - _December 2021 - Present_
 
-- Founded and coordinate a monthly community origami group, helping create a welcoming, inclusive environment for participants.
+- Coordinate a monthly community origami group, helping create a welcoming, inclusive environment for participants.
 - Organize meeting schedules and share event information through a website, mailing list, social media, and word of mouth.
-- Support participants with encouragement, individual guidance, and step-by-step instruction; led an origami workshop for a third-grade class.
 - Created a progressive origami curriculum that helps participants build skills at a comfortable pace.
+- Support participants with encouragement, individual guidance, and step-by-step instruction; led an origami workshop for a third-grade class.
 
 ### General Volunteer; Nursery Core Team Volunteer - [Channel Islands Restoration](https://cirweb.org/) - _June 2026 - Present_
 
-- Progressed from monthly volunteer events to weekly core-team shifts, contributing dependable support to nursery operations.
-- Performed hands-on tasks including planting, clearing weeds, laying ground cloth, watering plants, and cleaning pots for reuse.
-- Transplanted hundreds of delicate native plants with care.
-- Helped monitor plants for signs of pests or mold and kept the growing area orderly.
-- Worked cooperatively with staff and volunteers, and joined local preserve hikes to collect seeds and learn to identify native and non-native plants.
+- Progressed from monthly volunteer events to weekly core-team shifts, contributing dependable support to nursery operations
+- Perform hands-on tasks including planting, up-potting, clearing weeds, laying ground cloth, watering plants, and cleaning pots for reuse.
+- Monitor plants for signs of pests and mold and keep the growing area orderly.
+- Identify native plants to collect seeds at San Marcos Foothills Preserve.
+- Work cooperatively with staff and volunteers.
 
 ## Professional Experience
 

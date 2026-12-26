@@ -13,6 +13,12 @@
     font-size: 9.5pt;
     line-height: 1.2;
   }
+  .markdown-body {
+    font-size: 9.5pt;
+    line-height: 1.2;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+  }
 
   .markdown-body h1 {
     font-size: 20pt;
@@ -21,7 +27,7 @@
 
   .markdown-body h2 {
     font-size: 13pt;
-    margin: 10pt 0 3pt;
+    margin: 10pt 0 2pt;
   }
 
   .markdown-body h3 {
@@ -32,13 +38,9 @@
   .markdown-body p,
   .markdown-body ul,
   .markdown-body ol {
-    margin: 0 0 4pt;
+    margin: 0 0 2pt;
   }
 
-  .markdown-body {
-    font-size: 9.5pt;
-    line-height: 1.2;
-  }
 
   li {
     margin: 0 0 2pt;

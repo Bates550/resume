@@ -36,5 +36,10 @@
         ...pageParts
       ].join(" | ");
     </script>
+    <script>
+      if (window.location.pathname.split("/").includes("cover-letter")) {
+        document.body.classList.add("cover-letter-page");
+      }
+    </script>
   </body>
 </html>

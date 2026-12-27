@@ -53,5 +53,5 @@ B.S. Computer Engineering UC Santa Barbara
 
 - Hobby game development ([bates550.itch.io](https://bates550.itch.io/))
 - Origami Club ([805origami.com](https://www.805origami.com/))
-- [Surfing](./surfing.jpg)
+- [Surfing]({{ '/assets/images/surfing.jpg' | relative_url }})
 - Gardening

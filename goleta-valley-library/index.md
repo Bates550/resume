@@ -51,5 +51,5 @@ B.S. Computer Engineering UC Santa Barbara
 ## Other Interests
 
 - Hobby game development ([bates550.itch.io](https://bates550.itch.io/))
-- [Surfing](./surfing.jpg)
+- [Surfing](/surfing.jpg)
 - Gardening
